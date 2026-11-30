@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JazzCat — Nianhan Guo</title>
+<meta name="description" content="JazzCat: a generative platformer where gameplay rewrites the music and art.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../">Nianhan Guo</a>
+    <nav class="nav">
+      <a href="../#work">Work</a>
+      <a href="../#explorations" class="hide-sm">Explorations</a>
+      <a href="../#art">Art</a>
+      <a href="../#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="cs-hero">
+    <div class="eyebrow">Solo Developer · 2024</div>
+    <h1>JazzCat</h1>
+    <p class="lede">A generative platformer where a cat collects notes and hats that change the jazz soundtrack and background art in real time.</p>
+    <div class="facts">
+      <div><span>Role</span>Solo developer</div>
+      <div><span>Engine</span>Unity, C#</div>
+      <div><span>Year</span>2024</div>
+      <div><span>Play</span>itch.io</div>
+    </div>
+  </div>
+
+  <div class="full"><img src="../img/jazzcat-2.webp" alt="JazzCat title logo with a saxophone" loading="lazy"></div>
+  <div class="prose">
+    <h2>The visual system</h2>
+    <p>Collecting a hat doesn't just change the cat's look. It re-rolls the parameters of the background generator, so the procedural line art and shapes evolve as the player gets better, tying the foreground play to the atmosphere behind it.</p>
+    <h2>The audio system</h2>
+    <p>Instead of a fixed backing track, I built a runtime music engine in Unity that treats audio as a modular puzzle. It keeps a strict 4/4 framework but uses probability weights to choose between lead and non-lead instrument banks, with tunable randomness for pitch and instrument density, so every run sounds different and still stays in rhythm.</p>
+  </div>
+  <div class="pair"><img src="../img/jazzcat-cover.webp" alt="Level with generative line art over a piano keyboard" loading="lazy"><img src="../img/jazzcat-1.webp" alt="Game over screen with collected items" loading="lazy"></div>
+  <div class="prose">
+    <h2>Tuning from playtests</h2>
+    <p>I broke the music loops and background sprites into small, compatible modules, then tuned spawn intervals, probability weights, and friction based on playtesting until the difficulty curve and visual variety grew naturally with the player. Version 2 added a tutorial, hat collections, poison mushrooms, and a power-boost fish snack.</p>
+    <div class="btns"><a class="btn primary" href="https://nianhanguo.itch.io/jazzcat-version-2">Play JazzCat</a></div>
+  </div>
+
+  <div class="next">
+    <a href="../">← All work</a>
+    <a href="nicolasnail.html">Next: Nicolasnail →</a>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap"><span>© 2026 Nianhan Guo</span><a href="mailto:nguo@risd.edu">nguo@risd.edu</a></div>
+</footer>
+
+</body>
+</html>

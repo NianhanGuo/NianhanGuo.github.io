@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unfinished Study — Nianhan Guo</title>
+<meta name="description" content="Case study: reshaping a first-person horror game over five rounds of playtesting with about 50 players.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../">Nianhan Guo</a>
+    <nav class="nav">
+      <a href="../#work">Work</a>
+      <a href="../#explorations" class="hide-sm">Explorations</a>
+      <a href="../#art">Art</a>
+      <a href="../#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="cs-hero">
+    <div class="eyebrow">Case study · Player research</div>
+    <h1>Unfinished Study</h1>
+    <p class="lede">A first-person horror game I designed and built on my own, then reshaped over twelve weeks of playtesting. The goal was a game that is genuinely scary and always clear about what to do next.</p>
+    <div class="facts">
+      <div><span>Role</span>Solo designer &amp; developer</div>
+      <div><span>Timeline</span>12 weeks, fall 2026</div>
+      <div><span>Research</span>5 playtest rounds, ~50 players</div>
+      <div><span>Tools</span>Unity, C#, Figma, Procreate</div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h2>How I tested</h2>
+    <p>Every two weeks I brought a new build to a 25-person studio critique, five rounds in all, with about 50 players across the semester. Each round combined:</p>
+    <ul>
+      <li><strong>Observed play:</strong> I watched people play without helping, noting where they hesitated, got lost, or stopped being scared.</li>
+      <li><strong>Interviews:</strong> short conversations right after each session about what they felt and what confused them.</li>
+      <li><strong>Unmoderated play:</strong> players picked up the build on their own, so I could see what happened without me in the room.</li>
+      <li><strong>Critique:</strong> spoken and written feedback from classmates and faculty. I recorded each critique and summarized it into notes before deciding what to change.</li>
+    </ul>
+    <p>I designed the UI and guidance cues in Figma, and kept concept and reference boards there too. Art was drawn in Procreate.</p>
+
+    <h2>What I found, and what I changed</h2>
+
+    <div class="finding">
+      <div class="label">Finding 1 · Encounter design</div>
+      <h3>Players weren't afraid of the first monsters</h3>
+      <dl>
+        <dt>Observed</dt><dd>Level 1 had two skeletons that both came from the front. Players kept both in view and easily walked around them, so the tension drained away.</dd>
+        <dt>Changed</dt><dd>One skeleton now comes from the front and one from behind, so players have to watch both directions.</dd>
+        <dt>Result</dt><dd>Players reported feeling more scared and more focused.</dd>
+      </dl>
+    </div>
+
+    <div class="finding">
+      <div class="label">Finding 2 · Building fear</div>
+      <h3>The world needed to feel alive, not cute</h3>
+      <dl>
+        <dt>Observed</dt><dd>Once the encounters worked, players asked for more moments of real fear. The early art also undercut the mood: the skeletons were cute, with a 1:3 head-to-body ratio, and movement looked like objects sliding across the screen.</dd>
+        <dt>Changed</dt><dd>Added jumpscares timed to sound; monsters whose behavior escalates in phases over play time; camera shake and movement that change with the player's state; distinct movement for monsters and NPCs; and human-height skeletons with more realistic modeling.</dd>
+        <dt>Result</dt><dd>Most players now describe the game as genuinely scary, and many visibly flinch at the jumpscares.</dd>
+      </dl>
+    </div>
+
+    <div class="finding">
+      <div class="label">Finding 3 · Onboarding</div>
+      <h3>Players didn't know what to do next</h3>
+      <dl>
+        <dt>Observed</dt><dd>In early builds, players were often unsure what their next objective was.</dd>
+        <dt>Changed</dt><dd>Added visual cues alongside the text prompts, so the current goal is visible in the world as well as written on screen.</dd>
+        <dt>Result</dt><dd>Fewer players got lost.</dd>
+      </dl>
+    </div>
+
+    <div class="finding">
+      <div class="label">Finding 4 · Difficulty</div>
+      <h3>The game was too easy to be scary</h3>
+      <div class="metric"><span>~60% cleared on the first try</span><span class="arrow">→</span><span>~30% clear after several attempts</span></div>
+      <dl>
+        <dt>Changed</dt><dd>Difficulty took the most rounds of tuning, including the Level 2 professor ghost's movement along the ceiling and its attack speed.</dd>
+        <dt>Result</dt><dd>Players now say the difficulty feels right: hard enough to stay tense, fair enough to keep trying.</dd>
+      </dl>
+    </div>
+
+    <h2>Sharing the work</h2>
+    <p>I presented the development process to the class: each iteration, the choices I made, and the player feedback behind every one of them.</p>
+
+    <h2>What I took away</h2>
+    <ul>
+      <li>The most useful findings came from watching rather than asking. Players rarely say "this isn't scary"; they just walk around the monster.</li>
+      <li>Showing beats telling. Text prompts alone didn't stop people getting lost; cues in the world did.</li>
+    </ul>
+
+    <div class="btns"><a class="btn primary" href="https://nianhanguo.itch.io/">Play my games on itch.io</a></div>
+  </div>
+
+  <div class="next">
+    <a href="../">← All work</a>
+    <a href="vestige.html">Next: Vestige →</a>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap"><span>© 2026 Nianhan Guo</span><a href="mailto:nguo@risd.edu">nguo@risd.edu</a></div>
+</footer>
+
+</body>
+</html>

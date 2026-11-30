@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedBridge — Nianhan Guo</title>
+<meta name="description" content="RedBridge: a mystery game where three LLM-driven characters can lie to you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../">Nianhan Guo</a>
+    <nav class="nav">
+      <a href="../#work">Work</a>
+      <a href="../#explorations" class="hide-sm">Explorations</a>
+      <a href="../#art">Art</a>
+      <a href="../#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="cs-hero">
+    <div class="eyebrow">Lead Developer &amp; System Designer · 2024</div>
+    <h1>RedBridge</h1>
+    <p class="lede">A mystery where dialogue is generated live by three characters who can lie to you. Talking to them is the puzzle.</p>
+    <div class="facts">
+      <div><span>Role</span>Lead developer &amp; system designer</div>
+      <div><span>Stack</span>Unity, Python, FastAPI</div>
+      <div><span>Characters</span>3 LLM-driven NPCs</div>
+      <div><span>Year</span>2024</div>
+    </div>
+  </div>
+
+  <div class="full"><img src="../img/redbridge-home.webp" alt="RedBridge dialogue screen in a dark interior" loading="lazy"></div>
+  <div class="prose">
+    <h2>Narrative design</h2>
+    <p>To make the mystery solvable but replayable, I wrote a fixed "ground truth" timeline of the murder at the bridge, then gave each of the three characters (Jonah, Vic, and Selena) their own knowledge gaps and reasons to lie. The model sticks to each character's version of events, which creates deliberate contradictions, such as conflicting times around 10:10 PM, for the player to catch.</p>
+    <h2>System design</h2>
+    <p>The challenge wasn't generating text; it was controlling it. A Python and FastAPI backend sits between the Unity game and the language model and feeds it persona rules, world constraints, and the player's history in real time. That keeps characters consistent and stops them from breaking the fourth wall or giving away secrets too early.</p>
+  </div>
+  <div class="pair"><img src="../img/redbridge-system.webp" alt="Character in a dim corridor" loading="lazy"><img src="../img/redbridge-play.webp" alt="Bartender behind a lit bar counter" loading="lazy"></div>
+  <div class="prose">
+    <h2>Player agency</h2>
+    <p>Instead of picking from a dialogue tree, players type what they want to say. The game watches for trigger conditions: if a player points out the flaw in Vic's alibi about the river, the game state updates and the next layer of the mystery opens. When players drift, the characters steer them back toward key plot points, so every conversation is different while the story still holds together.</p>
+  </div>
+
+  <div class="next">
+    <a href="../">← All work</a>
+    <a href="jazzcat.html">Next: JazzCat →</a>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap"><span>© 2026 Nianhan Guo</span><a href="mailto:nguo@risd.edu">nguo@risd.edu</a></div>
+</footer>
+
+</body>
+</html>
