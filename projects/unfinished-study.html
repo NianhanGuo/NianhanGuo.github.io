@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unfinished Study — Nianhan Guo</title>
-<meta name="description" content="Case study: reshaping a first-person horror game over five rounds of playtesting with about 50 players.">
+<meta name="description" content="Case study: reshaping a first-person horror game over five rounds of playtesting with 50 players.">
 <meta property="og:title" content="Unfinished Study — a player research case study">
-<meta property="og:description" content="Reshaping a first-person horror game over five rounds of playtesting with about 50 players.">
+<meta property="og:description" content="Reshaping a first-person horror game over five rounds of playtesting with 50 players.">
 <meta property="og:image" content="https://nianhanguo.github.io/img/us-title.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,83 +33,68 @@
   <div class="cs-hero">
     <div class="eyebrow">Case study · Player research</div>
     <h1>Unfinished Study</h1>
-    <p class="lede">A first-person horror game I designed and built on my own, then reshaped over twelve weeks of playtesting. The goal was a game that is genuinely scary and always clear about what to do next.</p>
+    <p class="lede">A solo first-person game I designed in Unity and reshaped over twelve weeks of playtesting. The goal was a game that stays tense but is always clear about what to do next.</p>
     <div class="facts">
-      <div><span>Role</span>Solo designer &amp; developer</div>
+      <div><span>Role</span>Solo project · design lead</div>
       <div><span>Timeline</span>12 weeks, fall 2026</div>
-      <div><span>Research</span>5 playtest rounds, ~50 players</div>
-      <div><span>Tools</span>Unity, C#, Figma, Procreate</div>
+      <div><span>Research</span>5 rounds, 50 players</div>
+      <div><span>Built with</span>Unity, AI-assisted coding, generated and external art</div>
     </div>
   </div>
 
   <figure class="shot"><img src="../img/us-title.jpg" alt="Unfinished Study title screen: a dark drawing studio with a skeleton on a stand" width="1440" height="900"><figcaption>Title screen. The game takes place in a drawing studio at night.</figcaption></figure>
 
   <div class="prose">
+    <h2>My role</h2>
+    <p>I set the direction and made the design decisions. I built the game in Unity with AI-assisted coding, generated art, and external assets. My focus was how players experienced it: running the playtests, organizing the feedback, and deciding what to change.</p>
+
     <h2>How I tested</h2>
-    <p>Every two weeks I brought a new build to a 25-person studio critique, five rounds in all, with about 50 players across the semester. Each round combined:</p>
+    <p>Every two weeks I brought a new build to studio critique, five rounds in all, with 50 different players across the semester. Each round combined:</p>
     <ul>
-      <li><strong>Observed play:</strong> I watched people play without helping, noting where they hesitated, got lost, or stopped being scared.</li>
-      <li><strong>Interviews:</strong> short conversations right after each session about what they felt and what confused them.</li>
-      <li><strong>Unmoderated play:</strong> players picked up the build on their own, so I could see what happened without me in the room.</li>
+      <li><strong>Observed play:</strong> I watched people play without helping and noted where they got stuck.</li>
+      <li><strong>Interviews:</strong> short conversations after each session about what they felt and what confused them.</li>
+      <li><strong>Unmoderated play:</strong> players picked up the build on their own, without me in the room.</li>
       <li><strong>Critique:</strong> spoken and written feedback from classmates and faculty. I recorded each critique and summarized it into notes before deciding what to change.</li>
     </ul>
-    <p>I designed the UI and guidance cues in Figma, and kept concept and reference boards there too. Art was drawn in Procreate.</p>
 
     <h2>What I found, and what I changed</h2>
 
     <div class="finding">
-      <div class="label">Finding 1 · Encounter design</div>
-      <h3>Players weren't afraid of the first monsters</h3>
+      <div class="label">Onboarding</div>
+      <h3>Players new to games didn't know what to do next</h3>
+      <div class="metric"><span>3 of 5 stuck</span><span class="arrow">→</span><span>1 of 10 stuck</span></div>
       <dl>
-        <dt>Observed</dt><dd>Level 1 had two skeletons that both came from the front. Players kept both in view and easily walked around them, so the tension drained away.</dd>
-        <dt>Changed</dt><dd>One skeleton now comes from the front and one from behind, so players have to watch both directions.</dd>
-        <dt>Result</dt><dd>Players reported feeling more scared and more focused.</dd>
+        <dt>Observed</dt><dd>Players who rarely play games got stuck because they didn't know their next objective, while regular players found it self-explanatory. In one round, 3 of 5 players got stuck.</dd>
+        <dt>Changed</dt><dd>The game already had text prompts. I added visual cues in the room alongside them, so the current goal is visible in the world as well as written on screen.</dd>
+        <dt>Checked</dt><dd>In a later round, 1 of 10 players got stuck, and opening the instructions was enough to get them moving again.</dd>
       </dl>
     </div>
-    <figure class="shot"><div class="shot-pair"><img src="../img/us-playing.jpg" alt="First-person view of the studio with the first skeleton ahead" loading="lazy" width="1440" height="900"><img src="../img/us-rear.jpg" alt="The second skeleton behind the player, lit by the headlamp" loading="lazy" width="1440" height="900"></div><figcaption>One skeleton waits ahead; the second comes from behind, caught in the headlamp when you turn.</figcaption></figure>
+    <figure class="shot"><img src="../img/us-playing.jpg" alt="First-person view of the studio with a numbered marker above the first skeleton and the clipboard label below" loading="lazy" width="1440" height="900"><figcaption>The numbered marker in the room and the label on the clipboard both point to the current study.</figcaption></figure>
 
     <div class="finding">
-      <div class="label">Finding 2 · Building fear</div>
-      <h3>The world needed to feel alive, not cute</h3>
+      <div class="label">Encounter design</div>
+      <h3>Players weren't afraid of the first enemies</h3>
       <dl>
-        <dt>Observed</dt><dd>Once the encounters worked, players asked for more moments of real fear. The early art also undercut the mood: the skeletons were cute, with a 1:3 head-to-body ratio, and movement looked like objects sliding across the screen.</dd>
-        <dt>Changed</dt><dd>Added jumpscares timed to sound; monsters whose behavior escalates in phases over play time; camera shake and movement that change with the player's state; distinct movement for monsters and NPCs; and human-height skeletons with more realistic modeling.</dd>
-        <dt>Result</dt><dd>Most players now describe the game as genuinely scary, and many visibly flinch at the jumpscares.</dd>
+        <dt>Observed</dt><dd>Two early skeletons both came from the front, so players kept both in view and walked around them.</dd>
+        <dt>Changed</dt><dd>One now comes from the front and one from behind, so players have to watch both directions.</dd>
+        <dt>Checked</dt><dd>In the next critique, players said they felt more tense and more focused.</dd>
       </dl>
     </div>
+    <figure class="shot"><img src="../img/us-rear.jpg" alt="The second skeleton behind the player, lit by the headlamp" loading="lazy" width="1440" height="900"><figcaption>The second skeleton, caught in the headlamp when you turn around.</figcaption></figure>
 
-    <div class="finding">
-      <div class="label">Finding 3 · Onboarding</div>
-      <h3>Players didn't know what to do next</h3>
-      <dl>
-        <dt>Observed</dt><dd>In early builds, players were often unsure what their next objective was.</dd>
-        <dt>Changed</dt><dd>Added visual cues alongside the text prompts, so the current goal is visible in the world as well as written on screen.</dd>
-        <dt>Result</dt><dd>Fewer players got lost.</dd>
-      </dl>
-    </div>
-    <p>In the screenshots above, the numbered marker in the room and the label on the clipboard both point to the current study.</p>
-
-    <div class="finding">
-      <div class="label">Finding 4 · Difficulty</div>
-      <h3>The game was too easy to be scary</h3>
-      <div class="metric"><span>~60% cleared on the first try</span><span class="arrow">→</span><span>~30% clear after several attempts</span></div>
-      <dl>
-        <dt>Changed</dt><dd>Difficulty took the most rounds of tuning, including the Level 2 professor ghost's movement along the ceiling and its attack speed.</dd>
-        <dt>Result</dt><dd>Players now say the difficulty feels right: hard enough to stay tense, fair enough to keep trying.</dd>
-      </dl>
-    </div>
+    <p>Across the rounds I also tuned pacing and difficulty, including the speed of the professor ghost that moves along the ceiling in the second level, until playtesters described the difficulty as about right.</p>
 
     <h2>Interface</h2>
-    <p>I designed the menus in Figma and Procreate, using torn paper, charcoal sketches, and hand-lettered labels.</p>
+    <p>The menus use torn paper, charcoal sketches, and hand-lettered labels to match the studio setting.</p>
     <figure class="shot"><div class="shot-pair"><img src="../img/us-pause.jpg" alt="Pause menu with hand-lettered Resume, Controls and Assignments options" loading="lazy" width="1440" height="900"><img src="../img/us-assignments.jpg" alt="Assignment select screen with Drawing and Design levels" loading="lazy" width="1440" height="900"></div><figcaption>Pause menu and assignment select.</figcaption></figure>
 
     <h2>Sharing the work</h2>
-    <p>I presented the development process to the class: each iteration, the choices I made, and the player feedback behind every one of them.</p>
+    <p>I presented the process to the class: what I observed in each round, what I changed, and the reasoning behind each choice.</p>
 
     <h2>What I took away</h2>
     <ul>
-      <li>The most useful findings came from watching rather than asking. Players rarely say "this isn't scary"; they just walk around the monster.</li>
-      <li>Showing beats telling. Text prompts alone didn't stop people getting lost; cues in the world did.</li>
+      <li>The most useful findings came from watching rather than asking: I learned the most from where players got stuck.</li>
+      <li>Experience level matters. Regular players read the room on their own; people new to games needed the goal shown in the world, not only written on screen.</li>
     </ul>
 
     <div class="btns"><a class="btn primary" href="https://nianhanguo.itch.io/">Play my games on itch.io</a></div>
